@@ -1,7 +1,7 @@
 
-# 📧 Smart Email Templates
+# SmartMail
 
-**Smart Email Templates** is a cross-platform productivity tool built with Flutter that helps users save, manage, and reuse email formats with customizable fields. It also integrates AI to help compose new emails faster. Whether you're on a PC or mobile, this app simplifies emailing workflows and saves time.
+**SmartMail ** is a cross-platform productivity tool built with Flutter that helps users save, manage, and reuse email formats with customizable fields. It also integrates AI to help compose new emails faster. Whether you're on a PC or mobile, this app simplifies emailing workflows and saves time.
 
 ---
 
@@ -39,8 +39,8 @@
 
 ### Clone & Run
 ```bash
-git clone https://github.com/your-username/smart-email.git
-cd smart-email-templates
+git clone https://github.com/nidhisynoverge/smartmail.git
+cd smartmail
 flutter pub get
 flutter run
 ```

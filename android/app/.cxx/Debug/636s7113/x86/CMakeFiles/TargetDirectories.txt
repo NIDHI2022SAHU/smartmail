@@ -1,0 +1,2 @@
+D:/SmartMail/smartmail/android/app/.cxx/Debug/636s7113/x86/CMakeFiles/edit_cache.dir
+D:/SmartMail/smartmail/android/app/.cxx/Debug/636s7113/x86/CMakeFiles/rebuild_cache.dir
